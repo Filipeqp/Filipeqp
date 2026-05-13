@@ -9,7 +9,7 @@
 ╚═╝     ╚═╝╚══════╝╚═╝╚═╝     ╚══════╝
 ```
 
-# Ei! Eu sou o Filipe 👨‍💻
+# Eu sou o Filipe 👨‍💻
 
 ### Engenharia de Computação · PUC Minas · Ribeirão das Neves, MG
 
