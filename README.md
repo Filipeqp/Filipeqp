@@ -55,17 +55,6 @@
 - 📅 **Sistema de Gerenciamento de Eventos** — aplicação em Java para controle e organização de eventos
 - 🌱 **gotas-de-esperanca** — projeto em Dart com propósito social
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Filipe's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Filipeqp&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeqp&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff)
-
-</div>
 
 ---
 
@@ -78,8 +67,4 @@
 
 </div>
 
----
 
-<div align="center">
-  <sub>Feito com 💙 por Filipe Quaresma</sub>
-</div>
