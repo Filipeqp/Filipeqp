@@ -11,7 +11,7 @@
 
 # Eu sou o Filipe 👨‍💻
 
-### Engenharia de Computação · PUC Minas · Ribeirão das Neves, MG
+### Engenharia de Computação · PUC Minas · Belo Horizonte, MG
 
 </div>
 
