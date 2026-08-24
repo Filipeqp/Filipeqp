@@ -16,7 +16,9 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=550&lines=Full-Stack+Developer+em+forma%C3%A7%C3%A3o;Construindo+com+TypeScript%2C+React+%26+Node.js;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
+
+![Status](https://img.shields.io/badge/status-aberto%20a%20oportunidades-brightgreen?style=for-the-badge)
+
 </div>
 
 <br>
