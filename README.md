@@ -78,16 +78,20 @@ Organizador de faturas de cartão de crédito com categorização automática de
 **Stack:** React · Node.js · Prisma · PostgreSQL
 
 ### 💰 [MoneyTrack](https://github.com/Filipeqp/MoneyTrack)
-Sistema web de gestão de finanças pessoais para controle de receitas, despesas e planejamento financeiro.
+Sistema web de gestão de finanças pessoais para controle de receitas, despesas e planejamento financeiro.  
+**Stack:** Python
 
 ### 📅 [Sistema de Gerenciamento de Eventos](https://github.com/Filipeqp/Sistema-de-Gerenciamento-de-Eventos)
-Plataforma web para criação, organização e inscrição em eventos, com autenticação e gestão de participantes.
+Plataforma web para criação, organização e inscrição em eventos, com autenticação e gestão de participantes.  
+**Stack:** Java
 
 ### 🏨 [Sistema de Gestão Hoteleira](https://github.com/Filipeqp/Sistema_de_Gest-o_Hotelaria)
-Sistema em C para gerenciamento de clientes, quartos e estadias, com persistência em arquivos binários.
+Sistema em C para gerenciamento de clientes, quartos e estadias, com persistência em arquivos binários.  
+**Stack:** C
 
 ### 🌱 [gotas-de-esperanca](https://github.com/Filipeqp/gotas-de-esperanca-1)
-Projeto com propósito social desenvolvido em Dart.
+Projeto com propósito social desenvolvido em Dart.  
+**Stack:** Dart
 
 <br>
 
