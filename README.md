@@ -91,7 +91,7 @@ Sistema em C para gerenciamento de clientes, quartos e estadias, com persistênc
 
 ### 🌱 [gotas-de-esperanca](https://github.com/Filipeqp/gotas-de-esperanca-1)
 Projeto com propósito social desenvolvido em Dart.  
-**Stack:** Dart
+**Stack:** Dart · FireBase
 
 <br>
 
